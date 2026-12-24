@@ -1,0 +1,60 @@
+{
+  "contract_version": "0.1.0",
+  "record_id": "example-record-001",
+  "source": {
+    "source_id": "example-source-001",
+    "source_type": "conversation",
+    "locator": "examples/contracts/sample-conversation",
+    "title": "Conversación sintética de demostración",
+    "provider": "example",
+    "imported_at": "2026-12-24T00:00:00Z"
+  },
+  "created_at": "2026-12-24T00:05:00Z",
+  "items": {
+    "entities": [
+      {
+        "candidate_id": "entity-candidate-001",
+        "name": "Proyecto de ejemplo",
+        "kind": "project",
+        "description": "Entidad ficticia usada para mostrar el formato.",
+        "stable_identity": {
+          "category": "demo"
+        },
+        "activity": [],
+        "confidence": 0.99,
+        "evidence": [
+          {
+            "source_id": "example-source-001",
+            "quote": "Estamos evaluando un proyecto de ejemplo.",
+            "location": "mensaje 1"
+          }
+        ]
+      }
+    ],
+    "relationships": [],
+    "claims": [
+      {
+        "candidate_id": "claim-candidate-001",
+        "text": "El proyecto está en etapa de evaluación.",
+        "classification": "fact",
+        "status": "candidate",
+        "confidence": 0.95,
+        "evidence": [
+          {
+            "source_id": "example-source-001",
+            "quote": "Estamos evaluando un proyecto de ejemplo.",
+            "location": "mensaje 1"
+          }
+        ]
+      }
+    ],
+    "events": [],
+    "decisions": []
+  },
+  "review": {
+    "status": "draft",
+    "notes": [
+      "Ejemplo sintético; no contiene información real."
+    ]
+  }
+}
